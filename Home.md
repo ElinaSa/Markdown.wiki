@@ -17,5 +17,9 @@ Koodilohkolle ei ole valmista painiketta. Koodilohko alkaa kolmella _backtick_-m
 ```python
 print('Hippopotamus')
 ```
+| Sarakeotsikko 1 | Sarakeotsikko 2 |
+|---|---|
+Arvo 1 | Arvo 2
+Arvo A | Arvo B
 
 
