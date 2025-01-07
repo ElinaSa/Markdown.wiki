@@ -8,7 +8,7 @@ _Obsidian perustuu myös Markdown-kieleen._
 ## Obsidianin lataaminen
 Obsidian on ilmainen kotikäyttäjille ja voittoa tavoittelemattomien organisaatioiden jäsenille. Sen voi ladata [täältä](https://obsidian.md/).
 
-# Powershell-oikeudet
+## Powershell-oikeudet
 Jotta voi käyttää Visual Studio Codessa virtuaaliympäristöjä, tarvitset oikeudet **PowerShell**-skriptien suorittamiseen. Se tehdään PowerShell -ikkunassa komennolla: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`.
 
 ## Koodilohkot
@@ -22,7 +22,7 @@ print('Hippopotamus')
 Arvo 1 | Arvo 2
 Arvo A | Arvo B
 
-# HTML-tagit
+## HTML-tagit
 Markdown-koodin joukkoon voi myös kirjoittaa **HTML-koodia (Hyper Text Markup Language).**
 Githubissa normaalit Markdown-kielen ylä- ja alaindeksit eivät toimi, vaan ne pitää korvata HTML-tageilla, esim.:
 
